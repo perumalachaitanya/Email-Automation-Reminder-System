@@ -1,0 +1,8 @@
+Hello {{name}},
+
+This is your reminder regarding {{message_type}}.
+
+Scheduled Time: {{reminder_date}}
+
+Thank You,
+Automation Team
