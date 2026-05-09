@@ -190,7 +190,7 @@ python -m src.scheduler_system
 
 ## Email Received
 
-![Email](images/email_output.png)
+![Email](images/mail_output.png)
 
 ---
 
